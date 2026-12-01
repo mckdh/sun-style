@@ -2,8 +2,6 @@
 title: "First Classes & Starter Sessions"
 ---
 
-# First Classes & Starter Sessions
-
 My master always emphasized two core principles when teaching:
 > *"Teach martial arts as a passionate side endeavor; having your primary profession prevents unnecessary greed."*  
 > *"What we have learned is truly valuable. Always charge a fair price to honor that value."*

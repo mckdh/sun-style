@@ -1,7 +1,6 @@
 ---
 title: "Sun Style Internal Martial Arts: Tai Chi, Xingyi & Bagua"
 ---
-# Welcome to Sun Style Internal Martial Arts!
 
 ### My Journey in Martial Arts
 I was born and raised in South Korea and am now in my mid-40s. I’ve loved Chinese martial arts since childhood, especially Tai Chi. In my early 30s, I spent four years studying Tai Chi seriously, putting in plenty of time and savings, and even traveling to Wudang Mountain in China for a seminar.

@@ -2,8 +2,6 @@
 title: "Overview"
 ---
 
-# Training Overview
-
 Here you can find our starter sessions, progression roadmap, and training locations for Sun-Style Internal Martial Arts.
 
 ---
