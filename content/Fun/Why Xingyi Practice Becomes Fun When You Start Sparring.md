@@ -31,6 +31,7 @@ Health, fun, and self-defense are the three pillars of our training. If you want
 ---
 
 ### Related Notes & Training
+* [[Contents/Fun/Why Practicing Xingyi Alone Can Be Fun (Even Though It Sounds Boring)|Why Practicing Xingyi Alone Can Be Fun (Even Though It Sounds Boring)]]
 * [[index|About My Martial Arts Journey]]
 * [[Contents/Health/Xingyiquan and My Health (Part 1)|Xingyiquan and My Health (Part 1)]]
 * [[Contents/Self-Defense/What Does Application Really Mean in Xingyiquan|What Does "Application" Really Mean in Xingyiquan?]]
